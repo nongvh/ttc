@@ -1,0 +1,80 @@
+Uri: https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\bodymovin\5.12.2\lottie.min.js
+Content Type: application/javascript
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\css\all.min.css
+Content Type: text/css
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-brands-400.ttf
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-brands-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-brands-400.woff2
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-brands-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-regular-400.ttf
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-regular-400.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-regular-400.woff2
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-regular-400.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-solid-900.ttf
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-solid-900.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-solid-900.woff2
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-solid-900.woff2
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-v4compatibility.ttf
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-v4compatibility.ttf
+Content Type: application/octet-stream
+
+Uri: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/webfonts/fa-v4compatibility.woff2
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\ajax\libs\font-awesome\6.1.1\webfonts\fa-v4compatibility.woff2
+Content Type: application/octet-stream
+
+Uri: https://lf16-co.g-p-static.com/obj/pipo-sg/sky/card_american_express_v1_429e0f.svg
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\obj\pipo-sg\sky\card_american_express_v1_429e0f.svg
+Content Type: image/svg+xml
+
+Uri: https://lf16-co.g-p-static.com/obj/pipo-sg/sky/discover_5ec158.svg
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\obj\pipo-sg\sky\discover_5ec158.svg
+Content Type: image/svg+xml
+
+Uri: https://lf16-co.g-p-static.com/obj/pipo-sgcompliance/sky/mastercard-gray-update_7b3ceb.svg
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\obj\pipo-sgcompliance\sky\mastercard-gray-update_7b3ceb.svg
+Content Type: image/svg+xml
+
+Uri: https://lf16-co.g-p-static.com/obj/pipo-sgcompliance/sky/visa_light_c558fb.svg
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\obj\pipo-sgcompliance\sky\visa_light_c558fb.svg
+Content Type: image/svg+xml
+
+Uri: https://tik-tok-coins-manish.vercel.app/
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\index.htm
+Content Type: text/html
+
+Uri: https://tik-tok-coins-manish.vercel.app/css/style.css
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\css\style.css
+Content Type: text/css
+
+Uri: https://tik-tok-coins-manish.vercel.app/img/favicon.ico
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\img\favicon.ico
+Content Type: image/vnd.microsoft.icon
+
+Uri: https://tik-tok-coins-manish.vercel.app/img/paypal.svg
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\img\paypal.svg
+Content Type: image/svg+xml
+
+Uri: https://tik-tok-coins-manish.vercel.app/img/tiktok.png
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\img\tiktok.png
+Content Type: image/png
+
+Uri: https://tik-tok-coins-manish.vercel.app/js/index.js
+File Name: C:\Downloaded Web Sites\tik-tok-coins-manish.vercel.app\js\index.js
+Content Type: application/javascript
+
